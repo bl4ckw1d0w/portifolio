@@ -1,0 +1,48 @@
+LUANA CORDEIRO
+Network Operations Center (NOC) Analyst | Cybersecurity Professional | Golang Developer | AWS Cloud Enthusiast
+
+Brazilian technology professional with experience in Network Operations Center (NOC), Cybersecurity and Software Development. Passionate about automation, cloud infrastructure, networking and information security. Looking for international opportunities in Spain and Europe.
+
+EXPERIENCE
+L2K Telecom - NOC Analyst
+- Network monitoring
+- Fiber optic troubleshooting
+- IPv6 support
+- Router and ONU management
+- Incident response
+- Process automation
+
+IntruderLabs - Junior Software Developer
+- Golang development
+- AWS integrations
+- Internal security tools
+- Code auditing
+- Technical troubleshooting
+
+Cyber Security Analyst
+- Vulnerability assessment
+- Security reports
+- Threat analysis
+- Nessus
+- Nmap
+- Burp Suite
+- DefectDojo
+
+TECHNICAL SKILLS
+Networking 90%
+Cybersecurity 85%
+Golang 75%
+AWS 70%
+Linux 75%
+Automation 85%
+
+CERTIFICATIONS
+AWS | API Gateway | Service Mesh with Istio | Kubernetes | Cybersecurity Training
+
+LANGUAGES
+Portuguese - Native
+English - Intermediate
+Spanish - Learning
+LIBRAS - Fluent
+
+AVAILABLE FOR RELOCATION TO SPAIN AND EUROPE
